@@ -50,3 +50,14 @@ This project analyses simulated e-commerce customer feedback using Microsoft Exc
 
 ## Note
 This project uses simulated e-commerce customer feedback for portfolio and learning purposes. ChatGPT was used to assist with sentiment classification and business recommendations; the results were reviewed and organised in Excel.
+
+## Project Screenshots
+
+### 1. Customer Feedback Dashboard
+![Customer Feedback Dashboard](dashboard.png)
+
+### 2. PivotTable Analysis
+![PivotTable Analysis](pivot_analysis.png)
+
+### 3. AI Sentiment Analysis
+![AI Sentiment Analysis](ai_analysis.png)
